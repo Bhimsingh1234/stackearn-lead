@@ -1,0 +1,33 @@
+{
+  "name": "@stackearn/api",
+  "version": "4.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.js",
+    "start": "node src/server.js",
+    "build": "node --check src/server.js && node --check src/routes/index.js && node --check src/routes/auth.js && node --check src/middleware/auth.js && node --check src/services/email.js && node --check src/models/User.js && node --check src/models/Activity.js && node --check src/models/Lead.js && node --check src/models/Campaign.js && node --check src/models/FollowUp.js && node --check src/services/discovery.js && node --check src/services/places.js && node --check ../../scripts/create-admin.js",
+    "admin:create": "node ../../scripts/create-admin.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "mongoose": "^8.9.5",
+    "node-cron": "^3.0.3",
+    "zod": "^3.24.1",
+    "@aws-sdk/client-sesv2": "^3.750.0",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "express-rate-limit": "^7.5.0",
+    "jsonwebtoken": "^9.0.2",
+    "express-mongo-sanitize": "^2.2.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

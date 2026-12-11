@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "StackEarn Lead Finder",
+  "version": "4.0.0",
+  "description": "Manual business research capture and dashboard access for StackEarn Lead Finder.",
+  "permissions": [
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://localhost:5001/*"
+  ],
+  "action": {
+    "default_title": "StackEarn Lead Finder",
+    "default_popup": "index.html"
+  }
+}
