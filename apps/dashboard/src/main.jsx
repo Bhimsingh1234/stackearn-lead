@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import "./style.css";
 
-const API = import.meta.env.VITE_API_URL || "https://stackearn-leads.onrender.com/api/v1";
+const API = import.meta.env.VITE_API_URL || "/api/v1";
 let csrfToken = null;
 async function api(path, options = {}) {
   const method=(options.method||"GET").toUpperCase();
