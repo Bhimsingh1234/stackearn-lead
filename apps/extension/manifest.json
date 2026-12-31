@@ -1,14 +1,16 @@
+
 {
   "manifest_version": 3,
   "name": "StackEarn Lead Finder",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "Manual business research capture and dashboard access for StackEarn Lead Finder.",
   "permissions": [
     "activeTab",
     "tabs"
   ],
   "host_permissions": [
-    "http://localhost:5001/*"
+    "https://stackearn-leads.onrender.com/*",
+    "https://stackearn-lead.vercel.app/*"
   ],
   "action": {
     "default_title": "StackEarn Lead Finder",

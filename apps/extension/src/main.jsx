@@ -3,7 +3,7 @@ import {createRoot} from "react-dom/client";
 import {Search, ExternalLink, Save, CheckCircle2, AlertCircle} from "lucide-react";
 import "./style.css";
 
-const API="http://localhost:5001/api/v1";
+const API="https://stackearn-leads.onrender.com/api/v1";
 function App(){
  const [tab,setTab]=useState(null),[industry,setIndustry]=useState("Real Estate"),[city,setCity]=useState("Jaipur"),[message,setMessage]=useState(""),[busy,setBusy]=useState(false);
  async function capture(){
