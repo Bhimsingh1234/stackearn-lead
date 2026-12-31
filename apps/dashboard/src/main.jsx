@@ -8,6 +8,8 @@ import {
 } from "lucide-react";
 import "./style.css";
 
+
+// API CLALES
 const API = import.meta.env.VITE_API_URL || "/api/v1";
 let csrfToken = null;
 async function api(path, options = {}) {
